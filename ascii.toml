@@ -1,0 +1,24 @@
+# defaults for main.py, command line flags override these
+[generate]
+# image = "images/profile.png"
+# width = 45
+# mode = "both"
+# target = "card"
+# remove_background = false
+
+# QR codes, left to right
+[[links]]
+label = "LinkedIn"
+url = "https://www.linkedin.com/in/marcmatterson"
+
+[[links]]
+label = "Threads"
+url = "https://www.threads.com/@marccodess"
+
+[[links]]
+label = "Medium"
+url = "https://marcmatterson.medium.com"
+
+[[links]]
+label = "GitHub"
+url = "https://github.com/MarcMatterson"

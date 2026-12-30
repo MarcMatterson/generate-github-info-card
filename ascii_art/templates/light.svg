@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" font-size="16px">
+<style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.key {fill: #5e81ac;}
+.value {fill: #2e3440;}
+.cc {fill: #c8cfdc;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="530px" fill="#eceff4" rx="15"/>
+<text id="ascii_art" x="15" y="30" fill="#2e3440" class="ascii">
+</text>
+<text x="390" y="30" fill="#2e3440">
+<tspan x="390" y="30">Marc Matterson</tspan> —————————————————————————————————————————————
+<tspan x="390" y="70" fill="#4c566a">- Profile</tspan> ——————————————————————————————————————————————————
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Job title</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Lead Data Scientist</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Manchester, UK</tspan>
+<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Value Generated</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">~£30m</tspan>
+<tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Experience</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">10+ Years</tspan>
+<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Sectors</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Telecoms, Logistics, eCommerce</tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">~5K</tspan>
+<tspan x="390" y="230" fill="#4c566a">- Skills</tspan> ———————————————————————————————————————————————————
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Languages</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Python, R, SQL</tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Cloud/Platform</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Vertex AI, GCP, DBT</tspan>
+<tspan x="390" y="290" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">Machine learning, AI, LLMs</tspan>
+<tspan x="390" y="330" fill="#4c566a">- Contact</tspan> ——————————————————————————————————————————————————
+<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">www.marcmatterson.com</tspan>
+<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">marcmatterson@gmail.com</tspan>
+</text>
+</svg>

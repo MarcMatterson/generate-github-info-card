@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: validate-svgs
+        name: Validate card SVGs
+        entry: uv run python -m ascii_art.validate
+        language: system
+        files: '_card\.svg$|ascii_art/templates/.*\.svg$'
+        pass_filenames: false
